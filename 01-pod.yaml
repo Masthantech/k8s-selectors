@@ -2,7 +2,7 @@ apiVersion: v1
 kind: Pod 
 
 metadata: 
-  name: frontend
+  name: nginx
   labels: 
     purpose: demo 
 spec:
