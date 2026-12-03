@@ -1,17 +1,16 @@
 apiVersion: v1 
 kind: Pod 
-
 metadata: 
   name: nginx
   labels: 
     purpose: demo 
 spec:
-  #nodeSelector:
-    #hardisk: ssd
+  nodeSelector:
+    hardisk: ssd
   containers:
   - name: nginx
     image: nginx
-    imagePullPolicy: always
+    imagePullPolicy: Always
 
   
         
