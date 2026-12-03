@@ -5,13 +5,13 @@ metadata:
 spec:
   affinity:
     nodeAffinity:
-      requiredDuringSchedulingIgnoredDuringExecution:
-        nodeSelectorTerms:
-        - matchExpressions:
-          - key: disktype
-            operator: In
-            values:
-            - ssdd 
+      # requiredDuringSchedulingIgnoredDuringExecution:
+      #   nodeSelectorTerms:
+      #   - matchExpressions:
+      #     - key: disktype
+      #       operator: In
+      #       values:
+      #       - ssdd 
       preferredDuringSchedulingIgnoredDuringExecution:
       - weight: 1
         preference:
