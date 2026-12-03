@@ -11,7 +11,7 @@ spec:
           - key: disktype
             operator: In
             values:
-            - ssd
+            - ssdd
   containers: 
   - name: nginx 
     image: nginx          
