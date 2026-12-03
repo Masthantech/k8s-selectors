@@ -15,4 +15,4 @@ spec:
   - key: "hardware"
     operator: "Equal"
     value: "gpu" 
-    effeect: "NoSchedule"  
+    effect: "NoSchedule"  
