@@ -11,7 +11,7 @@ spec:
           - key: disktype
             operator: In
             values:
-            - ssdd
+            - ssd
       preferredDuringSchedulingIgnoredDuringExecution:
       - weight: 1
         preference:
