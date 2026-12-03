@@ -5,14 +5,14 @@ metadata:
   labels: 
     purpose: demo 
 spec:
-  nodeSelector:
-    disktype: ssd
+  # nodeSelector:
+  #   disktype: ssd
   containers:
   - name: nginx
     image: nginx
     imagePullPolicy: Always 
-  # tolerations:
-  # - key: "hardware"
-  #   operator: "Equal"
-  #   value: "gpu" 
-  #   effeect: "NoSchedule"  
+  tolerations:
+  - key: "hardware"
+    operator: "Equal"
+    value: "gpu" 
+    effeect: "NoSchedule"  
