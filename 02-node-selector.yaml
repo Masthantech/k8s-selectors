@@ -6,8 +6,13 @@ metadata:
     purpose: demo 
 spec:
   nodeSelector:
-    hardisk: ssd
+    disktype: ssd
   containers:
   - name: nginx
     image: nginx
-    imagePullPolicy: Always
+    imagePullPolicy: Always 
+  tolerations:
+  - key: "hardware"
+    operator: "Equal"
+    value: "gpu" 
+    effeect: "NoSchedule"  
