@@ -11,8 +11,8 @@ spec:
   - name: nginx
     image: nginx
     imagePullPolicy: Always 
-  tolerations:
-  - key: "hardware"
-    operator: "Equal"
-    value: "gpu" 
-    effeect: "NoSchedule"  
+  # tolerations:
+  # - key: "hardware"
+  #   operator: "Equal"
+  #   value: "gpu" 
+  #   effeect: "NoSchedule"  
