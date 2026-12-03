@@ -6,8 +6,8 @@ metadata:
   labels: 
     purpose: demo 
 spec:
-  nodeSelector:
-    hardisk: ssd
+  #nodeSelector:
+    #hardisk: ssd
   containers:
   - name: nginx
     image: nginx
