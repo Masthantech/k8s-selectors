@@ -20,9 +20,12 @@ spec:
         podAntiAffinity:
           requiredDuringSchedulingIgnoredDuringExecution:
           - labelSelector:
-            matchExpressions:
-            - key: component
-              operator: In
-              values:
-              - redis
-          topologyKey: "kubernetes.io/hostname"           
+              matchExpressions:
+              - key: component
+                operator: In
+                values:
+                - redis
+            topologyKey: "kubernetes.io/hostname"       
+      containers: 
+      - name: redis 
+        image: redis:7          
