@@ -8,6 +8,6 @@ spec:
   containers:
   - name: nginx 
     image: nginx 
-    imagePullpolicy: Always     
+    imagePullPolicy: Always     
   
         
