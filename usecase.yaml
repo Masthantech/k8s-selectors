@@ -44,27 +44,32 @@ spec:
     matchLabels: 
       component: frontend 
       project: roboshop 
-  spec: 
-    affinity: 
-        podAntiAffinity:
-          requiredDuringSchedulingIgnoredDuringExecution:
-          - labelSelector:
-              matchExpressions:
-              - key: component
-                operator: In
-                values:
-                - frontend
-            topologyKey: "kubernetes.io/hostname" 
+  template: 
+    metadata: 
+      labels: 
+        component: frontend 
+        project: roboshop 
+    spec: 
+      affinity: 
+          podAntiAffinity:
+            requiredDuringSchedulingIgnoredDuringExecution:
+            - labelSelector:
+                matchExpressions:
+                - key: component
+                  operator: In
+                  values:
+                  - frontend
+              topologyKey: "kubernetes.io/hostname" 
 
-        podAffinity:
-          requiredDuringSchedulingIgnoredDuringExecution:
-          - labelSelector:
-              matchExpressions:
-              - key: component
-                operator: In
-                values:
-                - redis
-            topologyKey: "kubernetes.io/hostname"     
-    containers: 
-    - name: nginx 
-      image: nginx        
+          podAffinity:
+            requiredDuringSchedulingIgnoredDuringExecution:
+            - labelSelector:
+                matchExpressions:
+                - key: component
+                  operator: In
+                  values:
+                  - redis
+              topologyKey: "kubernetes.io/hostname"     
+      containers: 
+      - name: nginx 
+        image: nginx        
