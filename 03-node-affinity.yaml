@@ -16,10 +16,10 @@ spec:
       - weight: 1
         preference:
           matchExpressions:
-          - key: another-node-label-key
+          - key: ram
             operator: In
             values:
-            - another-node-label-value      
+            - d5    
   containers: 
   - name: nginx 
     image: nginx          
