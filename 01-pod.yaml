@@ -5,6 +5,8 @@ metadata:
   labels:
     purpose: demo 
 spec: 
+  nodeSelector: 
+    disktype: ssd
   containers:
   - name: nginx 
     image: nginx 
