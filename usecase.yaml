@@ -1,0 +1,28 @@
+apiVersion: apps/v1 
+kind: Deployment 
+metadata: 
+  name: redis-cache 
+  labels: 
+    purpose: demo 
+spec: 
+  replicas: 2 
+  selector: 
+    matchLabels: 
+      component: redis
+      project:  roboshop 
+  template: 
+    metadata: 
+      labels: 
+        component: redis 
+        project: roboshop 
+    spec: 
+      affinity: 
+        podAntiAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+          - labelSelector:
+            matchExpressions:
+            - key: component
+              operator: In
+              values:
+              - redis
+          topologyKey: "kubernetes.io/hostname"           
